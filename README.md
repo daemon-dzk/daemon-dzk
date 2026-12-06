@@ -12,22 +12,14 @@ I'm daemon-dzk: Linux user, CTF beginner, and a professional at turning 30-secon
 
 ### About Me
 
-- **Focus:** Cybersecurity, starting with CTFs and wargames
-- **Daily driver:** Fedora Linux (GNOME, zsh)
-- **Currently learning:** OverTheWire wargames, Linux, scripting
+- **Focus:** starting with CTFs and linux tweaking
 - **Hobby:** Writing scripts nobody asked for
-- **Status:** LARPing, but with documentation
+- **Status:**LARPing, but with documentation
 - **Most-seen error:** `Permission denied`
 
 ### Tech Stack
 
 <img src="https://skillicons.dev/icons?i=linux,fedora,bash,python,git,github&theme=dark" alt="Linux, Fedora, Bash, Python, Git, GitHub">
-
-### Selected Work
-
-- **nautilus-scripts**: right-click automation for Nautilus. Script names are in Indonesian, for local flavor.
-- **inject.py**: types clipboard content into a Windows 11 VM through QEMU's QMP, because Ctrl+V was apparently too easy.
-- **Wargame notes**: learning notes from OverTheWire. No spoilers, no passwords. I'm LARPing, not leaking.
 
 ### Contact
 
