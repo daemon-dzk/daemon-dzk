@@ -6,7 +6,7 @@
 
 </div>
 
-# Hello, friend. 👋
+# Hello, friend!
 
 I'm daemon-dzk: Linux user, CTF beginner, and a professional at turning 30-second tasks into 3-hour scripts. I'm learning cybersecurity the honest way, one wargame level at a time.
 
